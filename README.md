@@ -3,7 +3,6 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?style=flat-square&logo=javascript&logoColor=161A17)
 ![HTML5 & CSS3](https://img.shields.io/badge/HTML5%20%26%20CSS3-Zero--Build-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/MakeCode-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Status: Archived](https://img.shields.io/badge/Status-Archived-6C757D?style=flat-square)
 ![License: MIT](https://img.shields.io/badge/License-MIT-1E5631?style=flat-square)
 
 ---
