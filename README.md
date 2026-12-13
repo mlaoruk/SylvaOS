@@ -21,6 +21,9 @@ Maintaining living botanical projects often requires consistent watering schedul
 | :---: | :---: |
 | ![SylvaOS Dashboard Overview](assets/website1.png) | ![SylvaOS Telemetry, Controls and AI Diagnosis](assets/website2.png) |
 | *Sticky header with theme picker, botanical hobby presets, 30 FPS Leaf Vision & Growth Journal, animated water reserve, and 60-LED ring visualizer.* | *Dual-axis Chart.js moisture & health history, irrigation controls, Web Serial console, environmental sensors, over-watering protection, and Gemini AI diagnosis.* |
+| **Live Botanical Rig & Overhead Camera** | **Reservoir Cup & Pump Flow Test** |
+| ![SylvaOS Hardware Rig with Plants](assets/plantstest.png) | ![SylvaOS Cup and Pump Testing Setup](assets/cupstest.png) |
+| *Cardboard rig holding the potted plant, SparkFun gator:soil probe, BBC micro:bit V2 + gator:bit v2.0, vinyl irrigation tubing, and overhead camera mount.* | *Submersible 3V pumps and supply cups wired for flow testing and calibrating the 35 mL watering pulse before live plant deployment.* |
 
 ---
 
