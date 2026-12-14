@@ -7,6 +7,10 @@
 
 ---
 
+[![hack:peel 2026 | #1](https://img.shields.io/badge/🏆_hack%3Apeel_2026-%231-EAB308?style=flat-square&logo=devpost&logoColor=EAB308&labelColor=111613)](https://devpost.com/software/sylvaos)
+
+---
+
 ## Overview
 
 **SylvaOS** is a zero-backend, browser-based plant irrigation dashboard and optical health monitor designed for indoor botanical hobbies—including terrariums, miniature bonsai, flowers grown for pressing, natural dye herbs, and everyday houseplants.
