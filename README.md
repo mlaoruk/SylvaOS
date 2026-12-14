@@ -1,6 +1,6 @@
 # SylvaOS — Plant Systems Monitor
 
-[![hack:peel 2026 | #1](https://img.shields.io/badge/🏆_hack%3Apeel_2026-%231-EAB308?style=flat-square&logo=devpost&logoColor=EAB308&labelColor=111613)](https://devpost.com/software/sylvaos)
+[![hack::peel 2026 | #1](https://img.shields.io/badge/🏆_hack%3Apeel_2026-%231-EAB308?style=flat-square&logo=devpost&logoColor=EAB308&labelColor=111613)](https://devpost.com/software/sylvaos)
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?style=flat-square&logo=javascript&logoColor=161A17)
 ![HTML5 & CSS3](https://img.shields.io/badge/HTML5%20%26%20CSS3-Zero--Build-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/MakeCode-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
